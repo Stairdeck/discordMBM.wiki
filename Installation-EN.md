@@ -1,5 +1,3 @@
-
-# Installation
 ## From releases
 1. Select release for your OS and download it from [releases page](https://github.com/Stairdeck/discordMBM/releases)
 2. Place binary with config in some place on your system
