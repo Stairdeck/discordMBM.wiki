@@ -3,6 +3,8 @@ Discord MBM is a tool which provide ability to manage bots with purpose to displ
 
 ![Discord Monitoring bots example](https://i.ibb.co/4FcZZGY/bots.jpg)
 
+Avaible Games: SCP:SL, Minecraft, Source(CS:GO, TF2, etc.), 7 Days To Die, Unreal Engine 3(Unreal Tournament 3 etc.)
+
 ## Credits
 Thanks a lot to
 
@@ -14,6 +16,8 @@ Thanks a lot to
 Discord MBM это утилита для управления ботами Discord, которые позволяют отображать онлайн на игровых серверах.
 
 ![Discord Monitoring bots example](https://i.ibb.co/4FcZZGY/bots.jpg)
+
+Доступные игры: SCP:SL, Minecraft, Source(CS:GO, TF2, и.т.п.), 7 Days To Die, Unreal Engine 3(Unreal Tournament 3 и.т.п.)
 
 ## Благодарности
 Большое спасибо:
