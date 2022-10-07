@@ -62,7 +62,7 @@ servers: # Servers sector, you can have any amount of it, 1 server per 1 discord
 ```
 
 ## Avaible game types
-### **!!! Each of game type requires different properties in ```info``` section of config. See ```config.example.yml```**
+**!!! Each of game type requires different properties in ```info``` section of config. See ```config.example.yml```**
 | Option | Game |
 | ------ | ------ |
 | ```scpsl``` | SCP: Secret Laboratory | 
