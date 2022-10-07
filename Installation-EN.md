@@ -9,6 +9,30 @@
 1. ```$ go get```
 2. ```$ go build -ldflags "-s -w" -o discordMBM main.go```
 
+## Making service (Linux)
+1. ```$ sudo nano /etc/systemd/system/discordmbm.service```
+2. Paste text below and change ```WorkingDirecory``` to path where you placed binary, also change ```ExecStart``` the same way, don't forget binary name
+```
+[Unit]
+Description=DiscordMBM
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/usr/discordMBM
+ExecStart=/home/usr/discordMBM discordMBM
+Restart=always
+User=user
+
+[Install]
+WantedBy=multi-user.target
+```
+3. Ctrl+O to save
+4. ```$ sudo systemctl daemon-reload ```
+5. ```$ sudo systemctl enable discordmbm.service```
+6. ```$ sudo service discordmbm start```
+7. ```$ sudo service discordmbm status``` to check
+
 # Configuration
 1. Rename ```config.example.yml``` to ```config.yml```]
 2. Edit ```config.yml``` by example
