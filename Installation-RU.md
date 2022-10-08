@@ -22,7 +22,7 @@ After=network.target
 [Service]
 Type=simple
 WorkingDirectory=/home/usr/discordMBM
-ExecStart=/home/usr/discordMBM discordMBM
+ExecStart=/home/usr/discordMBM/discordMBM
 Restart=always
 User=user
 
