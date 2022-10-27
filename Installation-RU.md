@@ -13,7 +13,7 @@
 
 ## Создание сервиса (ОС Linux)
 1. ```$ sudo nano /etc/systemd/system/discordmbm.service```
-2. Вставьте текст ниже, измените ```WorkingDirecory``` на папку, в которой содержится исполняемый файл, таким же образом измените ```ExecStart``` , не забудьте про имя исполняемого файла в последнем случае
+2. Вставьте текст ниже, измените ```WorkingDirecory``` на папку, в которой содержится исполняемый файл, таким же образом измените ```ExecStart``` , не забудьте про имя исполняемого файла в последнем случае, а также про имя пользователя, от имени которого будет запускаться на строке User=user
 ```
 [Unit]
 Description=DiscordMBM
@@ -45,12 +45,14 @@ logger: false # Выводить ли в лог дополнительную и�
 scpslConfig: # Конфиг для SCP:SL. Необходимо заполнить в том случае, если у Вас есть хотя бы один сервер SCP:SL
   accountID: 123 # ID аккаунта, можно найти тут: https://servers.scpslgame.com/ (Кликните по СВОЕМУ серверу, там будет AccountID)
   APIKey: "SecretKey" # Введите !api в консоли Вашего scp:sl сервера
+  refreshDelay: 30 # Время обновления и запроса к Nortwood API. Не выставляйте слишком низкие значения, а то забанят
 servers: # Сектор для игровых серверов, может быть сколько угодно. На 1 сервер 1 дискорд бот
   scpclassic: # Уникальное имя для сервера, какое - не имеет значение
     name: "SCP:SL Classic" # Имя Вашего сервера, будет отображаться в логах
     game: "scpsl" # Тип сервера, из доступных: scpsl, source (CS:GO, TF2 и.т.п.), mc, 7d2d, ut3
     botToken: "SecretToken" # Токен бота Discord
     botID: "1234" # ID бота дискорд
+    enabled: true # Включить бота и мониторинг, false - выключить
     info: # Дополнительная информация о сервере, для каждого типа нужны свои данные
       serverID: 55000 # Для SCP:SL необходим serverID, можно найти тут: https://servers.scpslgame.com/ (по аналогии с AccountID, только serverID)
   csgoclassic:
@@ -58,6 +60,8 @@ servers: # Сектор для игровых серверов, может бы�
     game: "source"
     botToken: "SecretToken"
     botID: "1234"
+    refreshDelay: 30 # Время обновления статуса онлайна
+    enabled: true
     info: # Для серверов на Source нужны ip и mapInfo
       ip: "127.0.0.1:27015" # Source server ip with port
       mapInfo: true # Если значение true, бот будет отображать также текущую карту. Пример: 0/20 on de_dust2
@@ -66,6 +70,8 @@ servers: # Сектор для игровых серверов, может бы�
     game: "mc"
     botToken: "SecretToken"
     botID: "1234"
+    refreshDelay: 30
+    enabled: true
     info: # Для Minecraft ip и maxPlayers(кол-во слотов)
       ip: "127.0.0.1:25565" # IP и порт
       maxPlayers: 20
@@ -74,6 +80,8 @@ servers: # Сектор для игровых серверов, может бы�
     game: "7d2d"
     botToken: "SecretToken"
     botID: "1234"
+    refreshDelay: 30
+    enabled: true
     info: # Для серверов 7 Days To Die telnetIP, telnetPassword, maxPlayers
       telnetIP: "192.168.228.69:8081" # TELNET IP и порт. Советую защитить сервис TELNET фаерволлом
       telnetPassword: "CHANGEME" # TELNET пароль
@@ -83,6 +91,8 @@ servers: # Сектор для игровых серверов, может бы�
     game: "ut3"
     botToken: "SecretToken"
     botID: "1234"
+    refreshDelay: 30
+    enabled: true
     info: # Для серверов на Unreal Engine 3 ip
       ip: "127.0.0.1:123" # IP и порт
 ```
