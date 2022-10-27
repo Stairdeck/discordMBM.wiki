@@ -11,7 +11,7 @@
 
 ## Making service (Linux)
 1. ```$ sudo nano /etc/systemd/system/discordmbm.service```
-2. Paste text below and change ```WorkingDirecory``` to path where you placed binary, also change ```ExecStart``` the same way, don't forget binary name
+2. Paste text below and change ```WorkingDirecory``` to path where you placed binary, also change ```ExecStart``` the same way, don't forget binary name and username from which name binary will be executed at User=user 
 ```
 [Unit]
 Description=DiscordMBM
